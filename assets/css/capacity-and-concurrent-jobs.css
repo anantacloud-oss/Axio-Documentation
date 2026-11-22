@@ -47,11 +47,12 @@
 
 .capacity-doc p {
   margin: 5px 0 10px;
+  font-size: 15px;
 }
 
 .capacity-doc .lead {
   margin-bottom: 17px;
-  font-size: 14px;
+  font-size: 15px;
 }
 
 .capacity-doc a {
@@ -98,7 +99,7 @@
 
 .metric-card span:not(.metric-icon) {
   color: #1b3158;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 650;
 }
 
@@ -112,7 +113,7 @@
   display: inline-block;
   margin-left: 5px;
   color: #365a8b;
-  font-size: 10px;
+  font-size: 13px;
   font-weight: 500;
 }
 
@@ -211,7 +212,6 @@
 
 .capacity-doc .table-wrap {
   overflow-x: auto;
-  border: 1px solid #d7e1ed;
   border-radius: 6px;
   background: #fff;
 }
@@ -229,6 +229,7 @@
   color: #13264d;
   text-align: left;
   font-weight: 700;
+  font-size: 15px !important;
 }
 
 .capacity-doc td {
@@ -236,6 +237,7 @@
   border-bottom: 1px solid #e1e8f1;
   color: #526887;
   vertical-align: top;
+  font-size: 15px !important;
 }
 
 .capacity-doc tbody tr:last-child td {
@@ -275,7 +277,7 @@
   border-radius: 6px;
   background: #fff;
   color: #23456f;
-  font-size: 11px;
+  font-size: 14px;
 }
 
 .flow-arrow {
@@ -299,7 +301,7 @@
 
 .runner-box > small {
   margin-bottom: 8px;
-  font-size: 9px;
+  font-size: 15px;
 }
 
 .job {
@@ -307,7 +309,7 @@
   margin: 4px 0;
   padding: 7px 5px;
   border-radius: 6px;
-  font-size: 10px;
+  font-size: 14px;
   text-align: center;
 }
 
@@ -349,7 +351,7 @@
 
 .parallel-box p {
   color: #087a4b;
-  font-size: 10px;
+  font-size: 14px;
 }
 
 /* Callouts */
@@ -367,6 +369,7 @@
 
 .capacity-doc .callout p {
   margin: 1px 0;
+  font-size: 15px; 
 }
 
 .capacity-doc .callout-icon {
@@ -412,7 +415,7 @@
   border-bottom: 1px solid #d7e4f1;
   background: #f2f7fb;
   color: #13264d;
-  font-size: 11px;
+  font-size: 14px;
   font-weight: 700;
 }
 
@@ -422,7 +425,7 @@
   gap: 9px;
   padding: 8px 10px;
   border-bottom: 1px solid #e5ebf2;
-  font-size: 11px;
+  font-size: 14px;
 }
 
 .example-row:last-child {
@@ -450,7 +453,7 @@
   padding: 5px 8px;
   border-radius: 6px;
   text-align: center;
-  font-size: 10px;
+  font-size: 14px;
 }
 
 .badge.full {
@@ -546,7 +549,7 @@
 
 .utilization-meter span {
   position: relative;
-  font-size: 10px;
+  font-size: 13px;
   z-index: 1;
 }
 
@@ -574,12 +577,12 @@
 
 .high-alert strong {
   color: #d92535;
-  font-size: 12px;
+  font-size: 14px;
 }
 
 .high-alert p {
   color: #526887;
-  font-size: 11px;
+  font-size: 14px;
 }
 
 /* Responsive */
@@ -614,4 +617,24 @@
   .utilization-card {
     grid-template-columns: 1fr;
   }
+}
+
+
+
+
+.capacity-doc {
+  position: relative;
+  width: 100%;
+  max-width: none;
+  box-sizing: border-box;
+  margin: -10px 0 0;
+  padding: 0 0 60px;
+  left: 0;
+  overflow-x: clip;
+  color: #405578;
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
 }

@@ -1,0 +1,122 @@
+
+/* Users & Role Assignment – Layout and Typography */
+
+.ura-page {
+  position: relative !important;
+
+  /* Position */
+  top: -30px !important;
+  left: -13px !important;
+
+  /* Expand towards right */
+  width: calc(100% + 26px) !important;
+  max-width: 1150px !important;
+
+  margin-left: 0 !important;
+  margin-right: auto !important;
+
+  /* Font */
+  font-size: 15px !important;
+  font-weight: 400 !important;
+  line-height: 1.5;
+
+  box-sizing: border-box;
+}
+
+.ura-page *,
+.ura-page *::before,
+.ura-page *::after {
+  box-sizing: border-box;
+}
+
+/* Main headings */
+.ura-page h1 {
+  font-size: 34px;
+  font-weight: 650 !important;
+}
+
+.ura-page h2 {
+  font-size: 24px;
+  font-weight: 600 !important;
+}
+
+.ura-page h3 {
+  font-weight: 550 !important;
+}
+
+/* Paragraphs and descriptions */
+.ura-page p,
+.ura-page li {
+  font-size: 15px !important;
+  font-weight: 400 !important;
+}
+
+/* Bold text */
+.ura-page strong {
+  font-weight: 600 !important;
+}
+
+/* Table typography */
+.ura-page table {
+  font-size: 15px !important;
+}
+
+.ura-page th {
+  font-weight: 600 !important;
+}
+
+.ura-page td {
+  font-weight: 400 !important;
+}
+
+/* Responsive */
+@media (max-width: 800px) {
+  .ura-page {
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 20px 18px 45px;
+  }
+}
+
+
+
+
+.ura-icon {
+    width: 62px;
+    height: 62px;
+    margin: 0 auto 10px;
+    border-radius: 50%;
+    background: #eaf3ff;
+    color: var(--ura-blue);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: 800;
+}
+
+
+
+.ura-table-icon
+ {
+    display: inline-flex;
+    width: 30px;
+    height: 30px;
+    margin-right: 8px;
+    border-radius: 50%;
+    background: #eaf3ff;
+    color: var(--ura-blue);
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    vertical-align: middle;
+}
+
+
+
+.main-content h1:first-of-type
+ {
+    margin-top: 0.2em;
+}

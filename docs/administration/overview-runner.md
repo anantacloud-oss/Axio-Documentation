@@ -9,6 +9,7 @@ permalink: /axio/administration/runner/overview-runner/
 
 <link rel="stylesheet" href="{{ '/assets/css/runners-overview.css' | relative_url }}">
 
+
 <div class="runners-doc">
 
   <h1>Runners – Overview</h1>
@@ -138,7 +139,7 @@ permalink: /axio/administration/runner/overview-runner/
             <td>axrun_1a2b3c</td>
             <td>runner-prod-1</td>
             <td>Linux · Docker</td>
-            <td>Acme Corporation</td>
+            <td>Organization</td>
             <td>
               v2.3.1
               <span class="badge latest">Latest</span>
@@ -151,7 +152,7 @@ permalink: /axio/administration/runner/overview-runner/
             <td>axrun_3c4d5e</td>
             <td>runner-ci-1</td>
             <td>Linux · Process</td>
-            <td>Axio</td>
+            <td>Workspace</td>
             <td>
               v2.3.0
               <span class="badge update">Update</span>
@@ -164,7 +165,7 @@ permalink: /axio/administration/runner/overview-runner/
             <td>axrun_5e6f7g</td>
             <td>runner-k8s-1</td>
             <td>Kubernetes</td>
-            <td>prod</td>
+            <td>Project</td>
             <td>
               v2.3.1
               <span class="badge latest">Latest</span>
@@ -177,7 +178,7 @@ permalink: /axio/administration/runner/overview-runner/
             <td>axrun_7g8h9i</td>
             <td>runner-dev-1</td>
             <td>Linux · Process</td>
-            <td>dev-team</td>
+            <td>Project</td>
             <td>
               v2.2.0
               <span class="badge deprecated">Deprecated</span>
@@ -190,7 +191,7 @@ permalink: /axio/administration/runner/overview-runner/
             <td>axrun_9i0j1k</td>
             <td>runner-test-1</td>
             <td>Linux · Docker</td>
-            <td>Trustary</td>
+            <td>Environment</td>
             <td>
               v2.3.1
               <span class="badge latest">Latest</span>
@@ -208,6 +209,7 @@ permalink: /axio/administration/runner/overview-runner/
   </section>
 
 </div>
+
 
 
 

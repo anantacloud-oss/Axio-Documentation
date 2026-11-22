@@ -212,7 +212,6 @@ permalink: /axio/administration/integrations/
       </div>
     </div>
 
-    <p class="note">Recommendations (for example “Connect your cloud provider”) appear when the org dashboard detects gaps. Click a KPI again to clear that filter.</p>
   </section>
 
   <section>
@@ -226,19 +225,6 @@ permalink: /axio/administration/integrations/
     </div>
   </section>
 
-  <section>
-    <h2>Export &amp; import format</h2>
-    <p>Export produces <code>version: 1</code> JSON with organization ID, timestamp, and non-secret metadata:</p>
-    <ul>
-      <li>Source control — id, provider, auth type, name, account, status</li>
-      <li>Secret providers — name, type, config shape (values not included)</li>
-      <li>Cloud — id, provider, name, auth method, status, regions, sync mode</li>
-      <li>Identity — id, name, type, domain, enabled</li>
-      <li>AI providers — id, kind, name, slug, enabled, health status</li>
-      <li>ChatOps — id, provider, name, events, enabled</li>
-    </ul>
-    <p>Import validates version and organization ID, then creates secret providers that do not already exist (matched by name and type). Other categories are not auto-created from import.</p>
-  </section>
 
 </div>
 

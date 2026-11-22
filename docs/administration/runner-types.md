@@ -60,8 +60,7 @@ permalink: /axio/administration/runner/runner-types/
 
      <h2><span class="icon purple">▤</span> Self-hosted</h2>
 
-     <p>Install <code>@axio/runner-core</code> on a VM, Docker host, or Kubernetes cluster. Connections are <strong>outbound-only</strong>.</p>
-
+   
      <div class="flow">
 
        <div class="flow-box">
@@ -138,7 +137,6 @@ permalink: /axio/administration/runner/runner-types/
 
          <code>axio-windows</code>
 
-         <span>…</span>
 
        </div>
 
@@ -172,7 +170,7 @@ permalink: /axio/administration/runner/runner-types/
 
      <div class="warning">⚠ &nbsp; Customers only pick a hosted label on the workload. Requires <code>providerRunnerAccessEnabled</code> on the plan.</div>
 
-     <p>Operators use Runners → <code>Hosted fleet</code> (or <code>scripts/setup-hosted-runner-fleet.ts</code> locally).</p>
+     <p>Operators use Runners → <code>Hosted fleet</code></p>
 
      <div class="info">ⓘ &nbsp; See hosted-fleet for more details.</div>
 

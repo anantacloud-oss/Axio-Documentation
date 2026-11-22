@@ -8,6 +8,7 @@ permalink: /axio/administration/runner/group/
 
 <link rel="stylesheet" href="{{ '/assets/css/runner-groups.css' | relative_url }}">
 
+
 <div class="runner-groups-doc">
 
   <h1>Runner groups</h1>
@@ -18,7 +19,7 @@ permalink: /axio/administration/runner/group/
   </p>
 
   <p class="intro">
-    Open <strong>Administration → Runners</strong> at <code>/admin/runners</code>, select the <strong>Setup</strong> tab,
+    Open <strong>Administration → Runners</strong>, select the <strong>Setup</strong> tab,
     then <strong>Step 1 — Create a runner group</strong>. Step 2 registers agents into the selected group.
     Think of a group like a GitHub Actions runner group: runners join the group; stacks and workflows target the group and labels.
   </p>
@@ -26,7 +27,6 @@ permalink: /axio/administration/runner/group/
   <div class="callout callout-info">
     <div class="callout-icon">i</div>
     <p>
-      Legacy routes such as <code>/administration/execution/runner-registration</code> redirect to <code>/admin/runners</code>.
       Provider-hosted fleet groups are managed separately on the <strong>Hosted fleet</strong> tab (platform provider orgs).
     </p>
   </div>
@@ -35,8 +35,7 @@ permalink: /axio/administration/runner/group/
     <h2>Default group</h2>
 
     <p>
-      Every organization gets a system <code>Default</code> group automatically the first time groups are listed
-      (<code>GET /organizations/:orgId/runner-groups</code>).
+      Every organization gets a system <code>Default</code> group automatically the first time groups are listed.
     </p>
 
     <div class="callout callout-info">
@@ -77,7 +76,7 @@ permalink: /axio/administration/runner/group/
             <td><code>runner:read</code> (or broader runner permissions via the UI)</td>
           </tr>
           <tr>
-            <td>Create, edit, delete groups (API)</td>
+            <td>Create, edit, delete groups</td>
             <td><code>runner:manage</code></td>
           </tr>
           <tr>
@@ -90,7 +89,7 @@ permalink: /axio/administration/runner/group/
 
     <p class="note">
       The Setup UI shows create/edit/delete controls when the user has <code>runner:manage</code> or
-      <code>runner:customer:manage</code>, but group mutations on the API require <code>runner:manage</code>.
+      <code>runner:customer:manage</code>, but group mutations require <code>runner:manage</code>.
       Read-only users see the group table without action buttons.
     </p>
   </section>
@@ -254,7 +253,7 @@ permalink: /axio/administration/runner/group/
 
       <ol class="steps">
         <li>
-          Open <strong>Runners → Setup</strong> (<code>/admin/runners?tab=setup</code>).
+          Open <strong>Runners → Setup</strong>.
         </li>
         <li>
           In Step 1, click <strong>Create group</strong>.
@@ -270,8 +269,7 @@ permalink: /axio/administration/runner/group/
       <div class="callout callout-info compact">
         <div class="callout-icon">i</div>
         <p>
-          Requires <code>runner:manage</code> on the API
-          (<code>POST /organizations/:orgId/runner-groups</code>).
+          Requires <code>runner:manage</code> on the API.
           Subject to organization group quota (<code>maxGroups</code>) when configured.
         </p>
       </div>
@@ -283,7 +281,7 @@ permalink: /axio/administration/runner/group/
       <p>
         Use the pencil icon on a group row. In the Setup UI you can change the name
         (except creating a second <code>Default</code>), description, and scope.
-        Saving calls <code>PATCH /organizations/:orgId/runner-groups/:groupId</code>.
+        Saving updates the selected group.
       </p>
       <p class="note">
         Changing scope may trigger the control plane to ensure the group’s internal default pool matches the new scope.
@@ -367,15 +365,12 @@ permalink: /axio/administration/runner/group/
         (which may create another internal pool) if you need a separate execution mode.
       </p>
 
-      <p class="note">
-        See repository docs <code>docs/RUNNER.md</code> and <code>docs/RUNNER_FLEET.md</code> for fleet and execution details.
-      </p>
     </div>
 
   </section>
 
-
 </div>
+
 
 
 

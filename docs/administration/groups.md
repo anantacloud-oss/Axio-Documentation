@@ -8,6 +8,7 @@ permalink: /axio/administration/groups/
 
 <link rel="stylesheet" href="{{ '/assets/css/groups.css' | relative_url }}">
 
+
 <div class="admin-groups-page">
 
   <h1>Administration — Groups</h1>
@@ -167,7 +168,7 @@ permalink: /axio/administration/groups/
             Organization resource navigation. Do not confuse with
             <strong>runner groups</strong> on the Runners page.
         </p>
-    </div>
+      </div>
     </section>
 
     <section class="groups-panel about-tabs">
@@ -184,6 +185,7 @@ permalink: /axio/administration/groups/
   </div>
 
 </div>
+
 
 
 

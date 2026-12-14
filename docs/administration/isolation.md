@@ -3,7 +3,7 @@ layout: default
 title: Isolation
 parent: Runner
 nav_order: 9
-permalink: /axio/administration/runner/isolation/
+permalink: /administration/runner/isolation/
 ---
 
 
@@ -285,12 +285,12 @@ permalink: /axio/administration/runner/isolation/
 <nav class="page-navigation cost-page-navigation" aria-label="Documentation navigation">
 
     <a class="nav-button previous"
-       href="{{ '/axio/administration/runner/lifecycle/' | relative_url }}">
+       href="{{ '/administration/runner/lifecycle/' | relative_url }}">
        ← Status and lifecycle
     </a>
 
     <a class="nav-button next"
-       href="{{ '/axio/administration/runner/capacity/' | relative_url }}">
+       href="{{ '/administration/runner/capacity/' | relative_url }}">
        Capacity and concurrent jobs →
     </a>
 

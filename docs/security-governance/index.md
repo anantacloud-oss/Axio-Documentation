@@ -4,7 +4,7 @@ title: Security & Governance
 nav_order: 6
 has_children: true
 has_toc: false
-permalink: /axio/security-governance/
+permalink: /security-governance/
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/security.css' | relative_url }}">
@@ -291,12 +291,12 @@ permalink: /axio/security-governance/
 <nav class="page-navigation cost-page-navigation" aria-label="Documentation navigation">
 
     <a class="nav-button previous"
-       href="{{ '/axio/operations/technical-debt/technical-debt-verification-readiness/' | relative_url }}">
+       href="{{ '/operations/technical-debt/technical-debt-verification-readiness/' | relative_url }}">
        ← Verification, Production Readiness 
     </a>
 
     <a class="nav-button next"
-       href="{{ '/axio/security-governance/governance-dashboard/' | relative_url }}">
+       href="{{ '/security-governance/governance-dashboard/' | relative_url }}">
        Governance Dashboard →
     </a>
 

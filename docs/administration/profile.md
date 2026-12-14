@@ -3,7 +3,7 @@ layout: default
 title: My Profile
 parent: Administration
 nav_order: 1
-permalink: /axio/administration/profile/
+permalink: /administration/profile/
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/profile.css' | relative_url }}">
@@ -362,12 +362,12 @@ permalink: /axio/administration/profile/
  <nav class="page-navigation cost-page-navigation" aria-label="Documentation navigation">
 
     <a class="nav-button previous"
-       href="{{ '/axio/ai/mcp-servers/' | relative_url }}">
+       href="{{ '/ai/mcp-servers/' | relative_url }}">
        ← AI MCP Servers
     </a>
 
     <a class="nav-button next"
-       href="{{ '/axio/administration/tenant/' | relative_url }}">
+       href="{{ '/administration/tenant/' | relative_url }}">
        Tenant →
     </a>
 

@@ -3,7 +3,7 @@ layout: default
 title: AI Prompt Library
 parent: AI
 nav_order: 2
-permalink: /axio/ai/prompt-library/
+permalink: /ai/prompt-library/
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/ai-prompt-library.css' | relative_url }}">
@@ -199,12 +199,12 @@ permalink: /axio/ai/prompt-library/
 <nav class="page-navigation cost-page-navigation" aria-label="Documentation navigation">
 
     <a class="nav-button previous"
-       href="{{ '/axio/ai/assistant/' | relative_url }}">
+       href="{{ '/ai/assistant/' | relative_url }}">
        ← Assistant
     </a>
 
     <a class="nav-button next"
-       href="{{ '/axio/ai/model-platform/' | relative_url }}">
+       href="{{ '/ai/model-platform/' | relative_url }}">
        Model Platform →
     </a>
 

@@ -3,7 +3,7 @@ title: Technical Debt — Governance & SLA
 layout: default
 parent: Technical Debt
 nav_order: 5
-permalink: /axio/operations/technical-debt/technical-debt-governance/
+permalink: /operations/technical-debt/technical-debt-governance/
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/technical-debt-governance.css' | relative_url }}">
@@ -141,12 +141,12 @@ permalink: /axio/operations/technical-debt/technical-debt-governance/
 <nav class="page-navigation cost-page-navigation" aria-label="Documentation navigation">
 
     <a class="nav-button previous"
-       href="{{ '/axio/operations/technical-debt/technical-debt-remediation/' | relative_url }}">
+       href="{{ '/operations/technical-debt/technical-debt-remediation/' | relative_url }}">
        ← Remediation & Workflows
     </a>
 
     <a class="nav-button next"
-       href="{{ '/axio/operations/technical-debt/technical-debt-prioritization/' | relative_url }}">
+       href="{{ '/operations/technical-debt/technical-debt-prioritization/' | relative_url }}">
        Prioritization & Dependency Intelligence →
     </a>
 

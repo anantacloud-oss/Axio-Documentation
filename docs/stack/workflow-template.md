@@ -5,7 +5,7 @@ parent: Stacks
 nav_order: 3
 has_children: true
 has_toc: false
-permalink: /axio/stack/workflow-template/
+permalink: /stack/workflow-template/
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/workflow.css' | relative_url }}">
@@ -453,7 +453,7 @@ This section is the overview for workflow templates. Use the topics below and ch
 
 <a
 class="nav-button previous"
-href="{{ '/axio/stack/manual-step/' | relative_url }}">
+href="{{ '/stack/manual-step/' | relative_url }}">
 
 ← Create Stack Manually
 
@@ -461,7 +461,7 @@ href="{{ '/axio/stack/manual-step/' | relative_url }}">
 
 <a
 class="nav-button next"
-href="{{ '/axio/stack/built-in/' | relative_url }}">
+href="{{ '/stack/built-in/' | relative_url }}">
 
 Built-In Templates →
 

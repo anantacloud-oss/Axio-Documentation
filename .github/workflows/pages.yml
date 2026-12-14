@@ -49,17 +49,20 @@ jobs:
         with:
           ruby-version: '3.3'
 
-      # 5. Build Developer homepage
+      # 5. Install AXio dependencies
+      - name: Install AXio Dependencies
+        working-directory: axio-source
+        run: bundle install
+
+      # 6. Build Developer homepage
       - name: Build Developer Homepage
         working-directory: axio-source
         run: |
-          bundle install
-
           bundle exec jekyll build \
             --baseurl "" \
             --destination "$RUNNER_TEMP/developer-build"
 
-      # 6. Build AXio documentation
+      # 7. Build AXio documentation
       - name: Build AXio
         working-directory: axio-source
         run: |
@@ -67,98 +70,115 @@ jobs:
             --baseurl "/axio" \
             --destination "$RUNNER_TEMP/axio-build"
 
-      # 7. Build Kaptan documentation
+      # 8. Install Kaptan dependencies
+      - name: Install Kaptan Dependencies
+        working-directory: kaptan-source
+        run: bundle install
+
+      # 9. Build Kaptan documentation
       - name: Build Kaptan
         working-directory: kaptan-source
         run: |
-          bundle install
-
           bundle exec jekyll build \
             --baseurl "/kaptan" \
             --destination "$RUNNER_TEMP/kaptan-build"
 
-      # 8. Create combined website structure
+      # 10. Create combined website structure
       - name: Combine Documentation
         run: |
+
           mkdir -p _site/axio
           mkdir -p _site/kaptan
 
-          # Preserve Developer homepage at /
+          # --------------------------------
+          # Developer Homepage
+          # --------------------------------
+
           cp "$RUNNER_TEMP/developer-build/index.html" \
              _site/index.html
 
-          # Preserve Developer homepage assets
           if [ -d "$RUNNER_TEMP/developer-build/assets" ]; then
             cp -a "$RUNNER_TEMP/developer-build/assets" _site/
           fi
 
-          # Copy AXio's own homepage
-          if [ -d "$RUNNER_TEMP/axio-build/axio" ]; then
-            cp -a "$RUNNER_TEMP/axio-build/axio/." _site/axio/
-          else
-            echo "ERROR: AXio homepage was not generated"
-            exit 1
-          fi
+          # --------------------------------
+          # AXio Documentation
+          # --------------------------------
 
-          # Copy remaining AXio pages and assets.
-          # Do not overwrite the Developer homepage.
+          echo "Copying AXio documentation..."
+
+          # Copy complete AXio build into /axio/
           rsync -a \
-            --exclude='/axio/' \
-            --exclude='/index.html' \
             --exclude='/CNAME' \
             "$RUNNER_TEMP/axio-build/" \
             _site/axio/
 
-          # Copy Kaptan's own homepage
-          if [ -d "$RUNNER_TEMP/kaptan-build/kaptan" ]; then
-            cp -a "$RUNNER_TEMP/kaptan-build/kaptan/." _site/kaptan/
-          else
-            echo "ERROR: Kaptan homepage was not generated"
-            exit 1
-          fi
+          # --------------------------------
+          # Kaptan Documentation
+          # --------------------------------
 
-          # Copy remaining Kaptan pages and assets
+          echo "Copying Kaptan documentation..."
+
+          # Copy complete Kaptan build into /kaptan/
           rsync -a \
-            --exclude='/kaptan/' \
-            --exclude='/index.html' \
             --exclude='/CNAME' \
             "$RUNNER_TEMP/kaptan-build/" \
             _site/kaptan/
 
-          # Preserve the existing custom domain
+          # --------------------------------
+          # GitHub Pages Configuration
+          # --------------------------------
+
           echo "developer.anantacloud.com" > _site/CNAME
 
-          # Prevent GitHub Pages from processing the output again
           touch _site/.nojekyll
 
-      # 9. Verify generated website
+      # 11. Verify generated website
       - name: Verify Combined Website
         run: |
-          echo "Developer homepage:"
+
+          echo "Checking Developer homepage..."
           test -f _site/index.html
 
-          echo "AXio homepage:"
+          echo "Checking AXio homepage..."
           test -f _site/axio/index.html
 
-          echo "Kaptan homepage:"
+          echo "Checking Kaptan homepage..."
           test -f _site/kaptan/index.html
 
-          echo "Checking assets:"
+          echo "Checking AXio assets..."
           test -d _site/axio/assets
+
+          echo "Checking Kaptan assets..."
           test -d _site/kaptan/assets
 
+          echo "Checking custom domain..."
+          test -f _site/CNAME
+
+          echo "Checking duplicate directories..."
+
+          if [ -d _site/axio/axio ]; then
+            echo "ERROR: Duplicate AXio directory found"
+            exit 1
+          fi
+
+          if [ -d _site/kaptan/kaptan ]; then
+            echo "ERROR: Duplicate Kaptan directory found"
+            exit 1
+          fi
+
           echo "Final website structure:"
-          find _site -maxdepth 2 -type f | sort | head -100
+          find _site -maxdepth 3 -type f | sort | head -150
 
-          echo "All basic deployment checks passed."
+          echo "All deployment checks passed."
 
-      # 10. Upload combined website
+      # 12. Upload combined website
       - name: Upload Pages Artifact
         uses: actions/upload-pages-artifact@v4
         with:
           path: _site
 
-  # 11. Deploy combined website
+  # 13. Deploy combined website
   deploy:
     runs-on: ubuntu-latest
     needs: build
@@ -171,4 +191,5 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
 

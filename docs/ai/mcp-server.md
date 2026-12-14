@@ -3,7 +3,7 @@ layout: default
 title: AI MCP Servers
 parent: AI
 nav_order: 4
-permalink: /axio/ai/mcp-servers/
+permalink: /ai/mcp-servers/
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/ai-mcp-servers.css' | relative_url }}">
@@ -207,12 +207,12 @@ Built-in JSON-RPC tools:
 <nav class="page-navigation cost-page-navigation" aria-label="Documentation navigation">
 
     <a class="nav-button previous"
-       href="{{ '/axio/ai/model-platform/' | relative_url }}">
+       href="{{ '/ai/model-platform/' | relative_url }}">
        ← Model Platform
     </a>
 
     <a class="nav-button next"
-       href="{{ '/axio/administration/profile/' | relative_url }}">
+       href="{{ '/administration/profile/' | relative_url }}">
        Profile →
     </a>
 

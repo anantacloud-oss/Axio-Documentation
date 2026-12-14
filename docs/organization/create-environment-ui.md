@@ -4,7 +4,7 @@ title: Create Environment from UI
 parent: Environments
 grand_parent: Organization
 nav_order: 1
-permalink: /axio/organization/environment/create-environment-ui/
+permalink: /organization/environment/create-environment-ui/
 ---
 
 <h1>
@@ -441,12 +441,12 @@ After the environment is created, configure governance from the Environments lis
 <div class="page-navigation">
 
     <a class="nav-button previous"
-        href="{{ '/axio/organization/workspace/create-workspace-platform-as-code/' | relative_url }}">
+        href="{{ '/organization/workspace/create-workspace-platform-as-code/' | relative_url }}">
         ← Create Workspace using Platform as Code
     </a>
 
     <a class="nav-button next"
-        href="{{ '/axio/organization/create-environment-platform-as-code/' | relative_url }}">
+        href="{{ '/organization/create-environment-platform-as-code/' | relative_url }}">
         Create Environment using Platform as Code →
     </a>
 

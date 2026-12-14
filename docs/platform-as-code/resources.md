@@ -4,7 +4,7 @@ title: Resources
 parent: Platform as Code
 nav_order: 2
 has_toc: false
-permalink: /axio/platform-as-code/resources/
+permalink: /platform-as-code/resources/
 ---
 
 # Resources
@@ -329,7 +329,7 @@ permalink: /axio/platform-as-code/resources/
 
 <a
 class="nav-button previous"
-href="{{ '/axio/platform-as-code/catalog/' | relative_url }}">
+href="{{ '/platform-as-code/catalog/' | relative_url }}">
 
 ← Catalog
 
@@ -337,7 +337,7 @@ href="{{ '/axio/platform-as-code/catalog/' | relative_url }}">
 
 <a
 class="nav-button next"
-href="{{ '/axio/platform-as-code/synchronization/' | relative_url }}">
+href="{{ '/platform-as-code/synchronization/' | relative_url }}">
 
 Synchronizations →
 

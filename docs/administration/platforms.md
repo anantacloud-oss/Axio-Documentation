@@ -3,7 +3,7 @@ layout: default
 title: Platforms
 parent: Runner
 nav_order: 4
-permalink: /axio/administration/runner/platform/
+permalink: /administration/runner/platform/
 ---
 
 
@@ -314,12 +314,12 @@ helm upgrade --install axio-runner ./kubernetes/helm \\
 <nav class="page-navigation cost-page-navigation" aria-label="Documentation navigation">
 
     <a class="nav-button previous"
-       href="{{ '/axio/administration/runner/registration/' | relative_url }}">
+       href="{{ '/administration/runner/registration/' | relative_url }}">
        ← Setup and registration
     </a>
 
     <a class="nav-button next"
-       href="{{ '/axio/administration/runner/tokens/' | relative_url }}">
+       href="{{ '/administration/runner/tokens/' | relative_url }}">
        Registration tokens →
     </a>
 

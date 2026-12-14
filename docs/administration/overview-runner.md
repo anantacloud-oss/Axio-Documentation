@@ -4,7 +4,7 @@ title: Runner – Overview
 parent: Runner
 nav_order: 1
 has_toc: false
-permalink: /axio/administration/runner/overview-runner/
+permalink: /administration/runner/overview-runner/
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/runners-overview.css' | relative_url }}">
@@ -216,12 +216,12 @@ permalink: /axio/administration/runner/overview-runner/
 <nav class="page-navigation cost-page-navigation" aria-label="Documentation navigation">
 
     <a class="nav-button previous"
-       href="{{ '/axio/administration/mfa/' | relative_url }}">
+       href="{{ '/administration/mfa/' | relative_url }}">
        ← MFA
     </a>
 
     <a class="nav-button next"
-       href="{{ '/axio/administration/runner/group/' | relative_url }}">
+       href="{{ '/administration/runner/group/' | relative_url }}">
        Runner groups →
     </a>
 

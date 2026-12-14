@@ -3,7 +3,7 @@ layout: default
 title: Status and lifecycle
 parent: Runner
 nav_order: 8
-permalink: /axio/administration/runner/lifecycle/
+permalink: /administration/runner/lifecycle/
 ---
 
 
@@ -283,12 +283,12 @@ permalink: /axio/administration/runner/lifecycle/
 <nav class="page-navigation cost-page-navigation" aria-label="Documentation navigation">
 
     <a class="nav-button previous"
-       href="{{ '/axio/administration/runner/targeting/' | relative_url }}">
+       href="{{ '/administration/runner/targeting/' | relative_url }}">
        ← Workload targeting
     </a>
 
     <a class="nav-button next"
-       href="{{ '/axio/administration/runner/isolation/' | relative_url }}">
+       href="{{ '/administration/runner/isolation/' | relative_url }}">
        Isolation →
     </a>
 

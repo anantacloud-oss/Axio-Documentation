@@ -3,7 +3,7 @@ layout: default
 title: Create Stack Manually
 parent: Stacks
 nav_order: 2
-permalink: /axio/stack/manual-step/
+permalink: /stack/manual-step/
 ---
 
 
@@ -509,7 +509,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 <a
 class="nav-button previous"
-href="{{ '/axio/stack/from-axio/' | relative_url }}">
+href="{{ '/stack/from-axio/' | relative_url }}">
 
 ← Create Stack from axio.yaml
 
@@ -517,7 +517,7 @@ href="{{ '/axio/stack/from-axio/' | relative_url }}">
 
 <a
 class="nav-button next"
-href="{{ '/axio/stack/workflow-template/' | relative_url }}">
+href="{{ '/stack/workflow-template/' | relative_url }}">
 
 Workflow Template →
 

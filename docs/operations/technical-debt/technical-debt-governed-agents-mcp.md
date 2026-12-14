@@ -3,7 +3,7 @@ title: Technical Debt — Governed Agents & MCP
 layout: default
 parent: Technical Debt
 nav_order: 9
-permalink: /axio/operations/technical-debt/technical-debt-governed-agents-mcp/
+permalink: /operations/technical-debt/technical-debt-governed-agents-mcp/
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/technical-debt-governed-agents-mcp.css' | relative_url }}">
@@ -156,12 +156,12 @@ permalink: /axio/operations/technical-debt/technical-debt-governed-agents-mcp/
  <nav class="page-navigation cost-page-navigation" aria-label="Documentation navigation">
 
     <a class="nav-button previous"
-       href="{{ '/axio/operations/technical-debt/technical-debt-lifecycle/' | relative_url }}">
+       href="{{ '/operations/technical-debt/technical-debt-lifecycle/' | relative_url }}">
        ← Lifecycle Intelligence
     </a>
 
     <a class="nav-button next"
-       href="{{ '/axio/operations/technical-debt/technical-debt-verification-readiness/' | relative_url }}">
+       href="{{ '/operations/technical-debt/technical-debt-verification-readiness/' | relative_url }}">
        Verification, Production Readiness →
     </a>
 

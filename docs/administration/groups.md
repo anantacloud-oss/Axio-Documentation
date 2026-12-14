@@ -3,7 +3,7 @@ layout: default
 title: Groups
 parent: Administration
 nav_order: 4
-permalink: /axio/administration/groups/
+permalink: /administration/groups/
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/groups.css' | relative_url }}">
@@ -192,12 +192,12 @@ permalink: /axio/administration/groups/
  <nav class="page-navigation cost-page-navigation" aria-label="Documentation navigation">
 
     <a class="nav-button previous"
-       href="{{ '/axio/administration/tenant/' | relative_url }}">
+       href="{{ '/administration/tenant/' | relative_url }}">
        ← Tenant
     </a>
 
     <a class="nav-button next"
-       href="{{ '/axio/administration/role-and-access/overview/' | relative_url }}">
+       href="{{ '/administration/role-and-access/overview/' | relative_url }}">
        Role & Access Overview →
     </a>
 

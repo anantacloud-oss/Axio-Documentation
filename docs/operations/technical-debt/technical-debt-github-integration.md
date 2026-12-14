@@ -3,7 +3,7 @@ title: Technical Debt — GitHub Integration & Maintenance
 layout: default
 parent: Technical Debt
 nav_order: 7
-permalink: /axio/operations/technical-debt/technical-debt-github-integration/
+permalink: /operations/technical-debt/technical-debt-github-integration/
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/technical-debt-github-integration.css' | relative_url }}">
@@ -292,12 +292,12 @@ signals to give you a unified view of infrastructure and code debt.
  <nav class="page-navigation cost-page-navigation" aria-label="Documentation navigation">
 
     <a class="nav-button previous"
-       href="{{ '/axio/operations/technical-debt/technical-debt-prioritization/' | relative_url }}">
+       href="{{ '/operations/technical-debt/technical-debt-prioritization/' | relative_url }}">
        ← Prioritization & Dependency Intelligence
     </a>
 
     <a class="nav-button next"
-       href="{{ '/axio/operations/technical-debt/technical-debt-lifecycle/' | relative_url }}">
+       href="{{ '/operations/technical-debt/technical-debt-lifecycle/' | relative_url }}">
        Lifecycle Intelligence →
     </a>
 

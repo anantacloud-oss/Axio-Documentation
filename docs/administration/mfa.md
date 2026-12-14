@@ -3,7 +3,7 @@ layout: default
 title: MFA
 parent: Administration
 nav_order: 6
-permalink: /axio/administration/mfa/
+permalink: /administration/mfa/
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/mfa.css' | relative_url }}">
@@ -219,12 +219,12 @@ permalink: /axio/administration/mfa/
 <nav class="page-navigation cost-page-navigation" aria-label="Documentation navigation">
 
     <a class="nav-button previous"
-       href="{{ '/axio/administration/role-and-access/users/' | relative_url }}">
+       href="{{ '/administration/role-and-access/users/' | relative_url }}">
        ← Users 
     </a>
 
     <a class="nav-button next"
-       href="{{ '/axio/administration/runner/overview-runner/' | relative_url }}">
+       href="{{ '/administration/runner/overview-runner/' | relative_url }}">
        Runner →
     </a>
 

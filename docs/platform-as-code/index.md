@@ -3,7 +3,7 @@ layout: default
 title: Platform as Code
 nav_order: 4
 has_toc: false
-permalink: /axio/platform-as-code/
+permalink: /platform-as-code/
 ---
 
 # Platform as Code
@@ -311,7 +311,7 @@ spec:
 
 <a
 class="nav-button previous"
-href="{{ '/axio/stack/built-in/' | relative_url }}">
+href="{{ '/stack/built-in/' | relative_url }}">
 
 ← Built-In Templates
 
@@ -319,7 +319,7 @@ href="{{ '/axio/stack/built-in/' | relative_url }}">
 
 <a
 class="nav-button next"
-href="{{ '/axio/platform-as-code/catalog/' | relative_url }}">
+href="{{ '/platform-as-code/catalog/' | relative_url }}">
 
 Catalog →
 

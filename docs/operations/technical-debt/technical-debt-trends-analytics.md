@@ -3,7 +3,7 @@ title: Technical Debt — Trends & Historical Analytics
 layout: default
 parent: Technical Debt
 nav_order: 3
-permalink: /axio/operations/technical-debt/technical-debt-trends/
+permalink: /operations/technical-debt/technical-debt-trends/
 ---
 
 
@@ -131,12 +131,12 @@ permalink: /axio/operations/technical-debt/technical-debt-trends/
  <nav class="page-navigation cost-page-navigation" aria-label="Documentation navigation">
 
     <a class="nav-button previous"
-       href="{{ '/axio/operations/technical-debt/technical-debt-aws-phase/' | relative_url }}">
+       href="{{ '/operations/technical-debt/technical-debt-aws-phase/' | relative_url }}">
        ← AWS account assessment
     </a>
 
     <a class="nav-button next"
-       href="{{ '/axio/operations/technical-debt/technical-debt-remediation/' | relative_url }}">
+       href="{{ '/operations/technical-debt/technical-debt-remediation/' | relative_url }}">
        Technical Debt — Remediation & Workflows →
     </a>
 

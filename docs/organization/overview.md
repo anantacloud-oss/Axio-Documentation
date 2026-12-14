@@ -4,7 +4,7 @@ title: Overview
 parent: Organization
 nav_order: 1
 description: Learn how Organization resources are structured in Axio.
-permalink: /axio/organization/overview/
+permalink: /organization/overview/
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/organization-overview.css' | relative_url }}">
@@ -701,7 +701,7 @@ href="{{ '/axio/' | relative_url }}">
 
 <a
 class="nav-button next"
-href="{{ '/axio/organization/project/create-project-ui/' | relative_url }}">
+href="{{ '/organization/project/create-project-ui/' | relative_url }}">
 
 Create Project using UI →
 

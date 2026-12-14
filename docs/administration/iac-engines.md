@@ -3,7 +3,7 @@ layout: default
 title: IaC Engines
 parent: Administration
 nav_order: 10
-permalink: /axio/administration/iac-engines/
+permalink: /administration/iac-engines/
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/iac-engines.css' | relative_url }}">
@@ -217,7 +217,7 @@ permalink: /axio/administration/iac-engines/
 <nav class="page-navigation cost-page-navigation" aria-label="Documentation navigation">
 
     <a class="nav-button previous"
-       href="{{ '/axio/administration/audit-logs/' | relative_url }}">
+       href="{{ '/administration/audit-logs/' | relative_url }}">
        ← Audit Logs
     </a>
 

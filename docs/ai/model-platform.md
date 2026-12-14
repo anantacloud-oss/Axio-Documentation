@@ -3,7 +3,7 @@ layout: default
 title: AI Model Platform
 parent: AI
 nav_order: 3
-permalink: /axio/ai/model-platform/
+permalink: /ai/model-platform/
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/ai-model-platform.css' | relative_url }}">
@@ -377,12 +377,12 @@ permalink: /axio/ai/model-platform/
 <nav class="page-navigation cost-page-navigation" aria-label="Documentation navigation">
 
     <a class="nav-button previous"
-       href="{{ '/axio/ai/prompt-library/' | relative_url }}">
+       href="{{ '/ai/prompt-library/' | relative_url }}">
        ← Prompt Library 
     </a>
 
     <a class="nav-button next"
-       href="{{ '/axio/ai/mcp-servers/' | relative_url }}">
+       href="{{ '/ai/mcp-servers/' | relative_url }}">
        MCP Servers →
     </a>
 

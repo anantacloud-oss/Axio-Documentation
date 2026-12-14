@@ -3,7 +3,7 @@ layout: default
 nav_order: 2
 parent: Operations
 title: Drift Detection
-permalink: /axio/operations/drift/
+permalink: /operations/drift/
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/drift-detection.css' | relative_url }}">
@@ -359,12 +359,12 @@ The **`operations`** platform entitlement (Professional and Enterprise plans) ga
 <div class="page-navigation">
 
     <a class="nav-button previous"
-        href="{{ '/axio/operations/approval/' | relative_url }}">
+        href="{{ '/operations/approval/' | relative_url }}">
         ← Approval
     </a>
 
     <a class="nav-button next"
-        href="{{ '/axio/operations/cost/' | relative_url }}">
+        href="{{ '/operations/cost/' | relative_url }}">
         Cost Explorer → 
     </a>
 

@@ -123,10 +123,10 @@
             <img src="{{ '/assets/images/trustary-logo.png' | relative_url }}" alt="" width="22" height="22">
             <span>Trustary</span>
           </span>
-          <span class="ac-tool-pill ac-tool-pill--kaptan" aria-disabled="true" data-tooltip="Coming soon">
+          <a href="{{ '/kaptan/' | relative_url }}" class="ac-tool-pill ac-tool-pill--kaptan">
             <img src="{{ '/assets/images/kaptan-logo.png' | relative_url }}" alt="" width="22" height="22">
             <span>Kaptan</span>
-          </span>
+          </a>
         </div>
       </div>
 
@@ -176,18 +176,20 @@
         </article>
 
         <article class="ac-product-card" data-product="kaptan">
-          <span class="ac-soon-chip">Coming soon</span>
           <div class="ac-product-logo ac-product-logo--light">
-            <img
-              src="{{ '/assets/images/kaptan-logo.png' | relative_url }}"
-              alt="Kaptan"
-              width="120"
-              height="120"
-            >
+            <img src="{{ '/assets/images/kaptan-logo.png' | relative_url }}" alt="Kaptan" width="120" height="120">
           </div>
+
           <h3>Kaptan</h3>
-          <p>Kubernetes operations platform to provision, observe, and run clusters with consistency across environments.</p>
-          <span class="ac-card-cta" aria-disabled="true">Explore Kaptan</span>
+
+          <p>
+            Kubernetes operations platform to provision, observe, and run clusters
+            with consistency across environments.
+          </p>
+
+          <a href="{{ '/kaptan/' | relative_url }}" class="ac-card-cta">
+             Explore Kaptan
+          </a>
         </article>
 
       </div>

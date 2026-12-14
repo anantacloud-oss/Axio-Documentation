@@ -3,7 +3,7 @@ layout: default
 title: Runner versions
 parent: Runner
 nav_order: 11
-permalink: /axio/administration/runner/version/
+permalink: /administration/runner/version/
 ---
 
 
@@ -119,12 +119,12 @@ permalink: /axio/administration/runner/version/
 <nav class="page-navigation cost-page-navigation" aria-label="Documentation navigation">
 
     <a class="nav-button previous"
-       href="{{ '/axio/administration/runner/capacity/' | relative_url }}">
+       href="{{ '/administration/runner/capacity/' | relative_url }}">
        ← Capacity and concurrent jobs
     </a>
 
     <a class="nav-button next"
-       href="{{ '/axio/administration/runner/offline-cleanup/' | relative_url }}">
+       href="{{ '/administration/runner/offline-cleanup/' | relative_url }}">
        Offline runner cleanup →
     </a>
 

@@ -4,7 +4,7 @@ title: Create Workspace using Platform as Code
 parent: Workspaces
 grand_parent: Organization
 nav_order: 2
-permalink: /axio/organization/workspace/create-workspace-platform-as-code/
+permalink: /organization/workspace/create-workspace-platform-as-code/
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/workspace-pac.css' | relative_url }}">
@@ -311,12 +311,12 @@ spec:
 <div class="page-navigation">
 
 <a class="nav-button previous"
-href="{{ '/axio/organization/workspace/create-workspace-ui/' | relative_url }}">
+href="{{ '/organization/workspace/create-workspace-ui/' | relative_url }}">
 ← Create Workspace from UI
 </a>
 
 <a class="nav-button next"
-href="{{ '/axio/organization/environment/create-environment-ui/' | relative_url }}">
+href="{{ '/organization/environment/create-environment-ui/' | relative_url }}">
 Create Environment from UI →
 </a>
 

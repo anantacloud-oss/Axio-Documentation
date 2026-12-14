@@ -3,7 +3,7 @@ layout: default
 title: Labels
 parent: Runner
 nav_order: 6
-permalink: /axio/administration/runner/labels/
+permalink: /administration/runner/labels/
 ---
 
 
@@ -283,12 +283,12 @@ permalink: /axio/administration/runner/labels/
 <nav class="page-navigation cost-page-navigation" aria-label="Documentation navigation">
 
     <a class="nav-button previous"
-       href="{{ '/axio/administration/runner/tokens/' | relative_url }}">
+       href="{{ '/administration/runner/tokens/' | relative_url }}">
        ← Registration tokens
     </a>
 
     <a class="nav-button next"
-       href="{{ '/axio/administration/runner/targeting/' | relative_url }}">
+       href="{{ '/administration/runner/targeting/' | relative_url }}">
        Workload targeting →
     </a>
 

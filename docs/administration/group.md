@@ -3,7 +3,7 @@ layout: default
 title: Runner groups
 parent: Runner
 nav_order: 2
-permalink: /axio/administration/runner/group/
+permalink: /administration/runner/group/
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/runner-groups.css' | relative_url }}">
@@ -377,12 +377,12 @@ permalink: /axio/administration/runner/group/
 <nav class="page-navigation cost-page-navigation" aria-label="Documentation navigation">
 
     <a class="nav-button previous"
-       href="{{ '/axio/administration/runner/overview-runner/' | relative_url }}">
+       href="{{ '/administration/runner/overview-runner/' | relative_url }}">
        ← Runners – Overview
     </a>
 
     <a class="nav-button next"
-       href="{{ '/axio/administration/runner/registration/' | relative_url }}">
+       href="{{ '/administration/runner/registration/' | relative_url }}">
        Setup and registration →
     </a>
 

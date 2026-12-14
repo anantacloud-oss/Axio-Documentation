@@ -4,7 +4,7 @@ title: Catalog
 has_toc: false
 parent: Platform as Code
 nav_order: 1
-permalink: /axio/platform-as-code/catalog/
+permalink: /platform-as-code/catalog/
 ---
 
 # Catalog
@@ -354,7 +354,7 @@ spec:
 
 <a
 class="nav-button previous"
-href="{{ '/axio/platform-as-code/' | relative_url }}">
+href="{{ '/platform-as-code/' | relative_url }}">
 
 ← Platform-As-Code
 
@@ -362,7 +362,7 @@ href="{{ '/axio/platform-as-code/' | relative_url }}">
 
 <a
 class="nav-button next"
-href="{{ '/axio/platform-as-code/resources/' | relative_url }}">
+href="{{ '/platform-as-code/resources/' | relative_url }}">
 
 Resources →
 

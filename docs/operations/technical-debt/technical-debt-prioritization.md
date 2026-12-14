@@ -3,7 +3,7 @@ title: Technical Debt — Prioritization & Dependency Intelligence
 layout: default
 parent: Technical Debt
 nav_order: 6
-permalink: /axio/operations/technical-debt/technical-debt-prioritization/
+permalink: /operations/technical-debt/technical-debt-prioritization/
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/technical-debt-prioritization.css' | relative_url }}">
@@ -118,12 +118,12 @@ permalink: /axio/operations/technical-debt/technical-debt-prioritization/
  <nav class="page-navigation cost-page-navigation" aria-label="Documentation navigation">
 
     <a class="nav-button previous"
-       href="{{ '/axio/operations/technical-debt/technical-debt-governance/' | relative_url }}">
+       href="{{ '/operations/technical-debt/technical-debt-governance/' | relative_url }}">
        ←  Governance & SLA 
     </a>
 
     <a class="nav-button next"
-       href="{{ '/axio/operations/technical-debt/technical-debt-github-integration/' | relative_url }}">
+       href="{{ '/operations/technical-debt/technical-debt-github-integration/' | relative_url }}">
        GitHub Integration & Maintenance →
     </a>
 

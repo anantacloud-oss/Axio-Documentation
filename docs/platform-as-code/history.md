@@ -4,7 +4,7 @@ title: History
 parent: Platform as Code
 nav_order: 4
 has_toc: false
-permalink: /axio/platform-as-code/history/
+permalink: /platform-as-code/history/
 ---
 
 # History
@@ -355,7 +355,7 @@ permalink: /axio/platform-as-code/history/
 
 <a
 class="nav-button previous"
-href="{{ '/axio/platform-as-code/synchronization/' | relative_url }}">
+href="{{ '/platform-as-code/synchronization/' | relative_url }}">
 
 ← Synchronizations
 
@@ -363,7 +363,7 @@ href="{{ '/axio/platform-as-code/synchronization/' | relative_url }}">
 
 <a
 class="nav-button next"
-href="{{ '/axio/operations/approval/' | relative_url }}">
+href="{{ '/operations/approval/' | relative_url }}">
 
 Approval →
 

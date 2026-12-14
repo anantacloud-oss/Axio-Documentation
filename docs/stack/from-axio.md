@@ -3,7 +3,7 @@ layout: default
 title: Create Stack from axio.yaml
 parent: Stacks
 nav_order: 1
-permalink: /axio/stack/from-axio/
+permalink: /stack/from-axio/
 ---
 
 
@@ -264,7 +264,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 <a
 class="nav-button previous"
-href="{{ '/axio/organization/environment/create-environment-platform-as-code/' | relative_url }}">
+href="{{ '/organization/environment/create-environment-platform-as-code/' | relative_url }}">
 
 ← Create Environment using Platform as Code
 
@@ -272,7 +272,7 @@ href="{{ '/axio/organization/environment/create-environment-platform-as-code/' |
 
 <a
 class="nav-button next"
-href="{{ '/axio/stack/manual-step/' | relative_url }}">
+href="{{ '/stack/manual-step/' | relative_url }}">
 
 Create Stack manually →
 

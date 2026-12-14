@@ -3,7 +3,7 @@ layout: default
 title: Integrations
 parent: Administration
 nav_order: 8
-permalink: /axio/administration/integrations/
+permalink: /administration/integrations/
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/integration.css' | relative_url }}">
@@ -232,12 +232,12 @@ permalink: /axio/administration/integrations/
 <nav class="page-navigation cost-page-navigation" aria-label="Documentation navigation">
 
     <a class="nav-button previous"
-       href="{{ '/axio/administration/runner/runner-types/' | relative_url }}">
+       href="{{ '/administration/runner/runner-types/' | relative_url }}">
        ← Runner Types 
     </a>
 
     <a class="nav-button next"
-       href="{{ '/axio/administration/audit-logs/' | relative_url }}">
+       href="{{ '/administration/audit-logs/' | relative_url }}">
        Audit Logs →
     </a>
 

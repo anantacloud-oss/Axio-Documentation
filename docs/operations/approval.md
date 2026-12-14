@@ -3,7 +3,7 @@ layout: default
 nav_order: 1
 parent: Operations
 title: Approvals
-permalink: /axio/operations/approval/
+permalink: /operations/approval/
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/approvals.css' | relative_url }}">
@@ -686,12 +686,12 @@ Pending items are grouped into three categories in the inbox:
 <div class="page-navigation">
 
     <a class="nav-button previous"
-        href="{{ '/axio/platform-as-code/history/' | relative_url }}">
+        href="{{ '/platform-as-code/history/' | relative_url }}">
         ← History
     </a>
 
     <a class="nav-button next"
-        href="{{ '/axio/operations/drift/' | relative_url }}">
+        href="{{ '/operations/drift/' | relative_url }}">
         Drift Detection →
     </a>
 

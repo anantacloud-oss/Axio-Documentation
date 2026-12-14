@@ -4,7 +4,7 @@ title: Synchronizations
 parent: Platform as Code
 nav_order: 3
 has_toc: false
-permalink: /axio/platform-as-code/synchronization/
+permalink: /platform-as-code/synchronization/
 ---
 
 # Synchronizations
@@ -472,7 +472,7 @@ permalink: /axio/platform-as-code/synchronization/
 
 <a
 class="nav-button previous"
-href="{{ '/axio/platform-as-code/resources/' | relative_url }}">
+href="{{ '/platform-as-code/resources/' | relative_url }}">
 
 ← Resources
 
@@ -480,7 +480,7 @@ href="{{ '/axio/platform-as-code/resources/' | relative_url }}">
 
 <a
 class="nav-button next"
-href="{{ '/axio/platform-as-code/history/' | relative_url }}">
+href="{{ '/platform-as-code/history/' | relative_url }}">
 
 History →
 

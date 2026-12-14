@@ -3,7 +3,7 @@ layout: default
 title: Built-In Template
 parent: Workflow Template
 nav_order: 2
-permalink: /axio/stack/built-in/
+permalink: /stack/built-in/
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/built-in.css' | relative_url }}">
@@ -146,7 +146,7 @@ permalink: /axio/stack/built-in/
 
 <a
 class="nav-button previous"
-href="{{ '/axio/stack/workflow-template/' | relative_url }}">
+href="{{ '/stack/workflow-template/' | relative_url }}">
 
 ← Workflow Templates
 
@@ -154,7 +154,7 @@ href="{{ '/axio/stack/workflow-template/' | relative_url }}">
 
 <a
 class="nav-button next"
-href="{{ '/axio/platform-as-code/' | relative_url }}">
+href="{{ '/platform-as-code/' | relative_url }}">
 
 Platform as Code →
 

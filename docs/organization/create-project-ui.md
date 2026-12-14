@@ -4,7 +4,7 @@ title: Create Project from UI
 parent: Projects
 grand_parent: Organization
 nav_order: 1
-permalink: /axio/organization/project/create-project-ui/
+permalink: /organization/project/create-project-ui/
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/project-ui.css' | relative_url }}">
@@ -396,7 +396,7 @@ After creating the Project:
 
 <a
 class="nav-button previous"
-href="{{ '/axio/organization/overview/' | relative_url }}">
+href="{{ '/organization/overview/' | relative_url }}">
 
 ← Overview
 
@@ -404,7 +404,7 @@ href="{{ '/axio/organization/overview/' | relative_url }}">
 
 <a
 class="nav-button next"
-href="{{ '/axio/organization/project/create-project-platform-as-code/' | relative_url }}">
+href="{{ '/organization/project/create-project-platform-as-code/' | relative_url }}">
 
 Create Project using Platform as Code →
 

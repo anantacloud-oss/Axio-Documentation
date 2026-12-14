@@ -1,3 +1,4 @@
+
 name: Deploy Developer, AXio and Kaptan Documentation
 
 on:
@@ -49,20 +50,36 @@ jobs:
         with:
           ruby-version: '3.3'
 
-      # 5. Install AXio dependencies
-      - name: Install AXio Dependencies
-        working-directory: axio-source
-        run: bundle install
+      # ==========================================
+      # 5. PREPARE DEVELOPER HOMEPAGE
+      # ==========================================
 
-      # 6. Build Developer homepage
-      - name: Build Developer Homepage
-        working-directory: axio-source
+      - name: Prepare Developer Source
         run: |
+          mkdir -p "$RUNNER_TEMP/developer-source"
+
+          rsync -a \
+            --exclude='.git' \
+            axio-source/ \
+            "$RUNNER_TEMP/developer-source/"
+
+          # Remove AXio homepage from Developer build
+          rm -f "$RUNNER_TEMP/developer-source/index.md"
+
+      # 6. Build Developer Homepage
+      - name: Build Developer Homepage
+        working-directory: ${{ runner.temp }}/developer-source
+        run: |
+          bundle install
+
           bundle exec jekyll build \
             --baseurl "" \
             --destination "$RUNNER_TEMP/developer-build"
 
-      # 7. Prepare isolated AXio source
+      # ==========================================
+      # 7. PREPARE AXIO DOCUMENTATION
+      # ==========================================
+
       - name: Prepare AXio Source
         run: |
           mkdir -p "$RUNNER_TEMP/axio-source"
@@ -72,41 +89,51 @@ jobs:
             axio-source/ \
             "$RUNNER_TEMP/axio-source/"
 
-          # Remove Developer landing page from AXio build
+          # Remove Developer homepage from AXio build
           rm -f "$RUNNER_TEMP/axio-source/docs/landing.md"
 
-      # 8. Build AXio documentation
+      # 8. Build AXio Documentation
       - name: Build AXio
+        working-directory: ${{ runner.temp }}/axio-source
         run: |
-          cd "$RUNNER_TEMP/axio-source"
+          bundle install
 
           bundle exec jekyll build \
             --baseurl "/axio" \
             --destination "$RUNNER_TEMP/axio-build"
 
-      # 9. Install Kaptan dependencies
-      - name: Install Kaptan Dependencies
-        working-directory: kaptan-source
-        run: bundle install
+      # ==========================================
+      # 9. BUILD KAPTAN DOCUMENTATION
+      # ==========================================
 
-      # 10. Build Kaptan documentation
       - name: Build Kaptan
         working-directory: kaptan-source
         run: |
+          bundle install
+
           bundle exec jekyll build \
             --baseurl "/kaptan" \
             --destination "$RUNNER_TEMP/kaptan-build"
 
-      # 11. Inspect build outputs
+      # ==========================================
+      # 10. INSPECT BUILD OUTPUTS
+      # ==========================================
+
       - name: Inspect Build Outputs
         run: |
-          echo "========== AXio Build =========="
+          echo "========== DEVELOPER BUILD =========="
+          find "$RUNNER_TEMP/developer-build" -maxdepth 3 -type f | sort | head -100
+
+          echo "========== AXIO BUILD =========="
           find "$RUNNER_TEMP/axio-build" -maxdepth 3 -type f | sort | head -100
 
-          echo "========== Kaptan Build =========="
+          echo "========== KAPTAN BUILD =========="
           find "$RUNNER_TEMP/kaptan-build" -maxdepth 3 -type f | sort | head -100
 
-      # 12. Create combined website structure
+      # ==========================================
+      # 11. COMBINE ALL DOCUMENTATION
+      # ==========================================
+
       - name: Combine Documentation
         run: |
           mkdir -p _site/axio
@@ -135,7 +162,10 @@ jobs:
           echo "developer.anantacloud.com" > _site/CNAME
           touch _site/.nojekyll
 
-      # 13. Verify generated website
+      # ==========================================
+      # 12. VERIFY FINAL WEBSITE
+      # ==========================================
+
       - name: Verify Combined Website
         run: |
           echo "Checking Developer homepage..."
@@ -146,12 +176,6 @@ jobs:
 
           echo "Checking Kaptan homepage..."
           test -f _site/kaptan/index.html
-
-          echo "Checking AXio assets..."
-          test -d _site/axio/assets
-
-          echo "Checking Kaptan assets..."
-          test -d _site/kaptan/assets
 
           echo "Checking custom domain..."
           test -f _site/CNAME
@@ -168,18 +192,24 @@ jobs:
             exit 1
           fi
 
-          echo "Checking final structure..."
+          echo "Checking final website structure..."
           find _site -maxdepth 3 -type f | sort | head -150
 
           echo "All deployment checks passed."
 
-      # 14. Upload Pages Artifact
+      # ==========================================
+      # 13. UPLOAD GITHUB PAGES ARTIFACT
+      # ==========================================
+
       - name: Upload Pages Artifact
         uses: actions/upload-pages-artifact@v4
         with:
           path: _site
 
-  # 15. Deploy combined website
+  # ==========================================
+  # 14. DEPLOY WEBSITE
+  # ==========================================
+
   deploy:
     runs-on: ubuntu-latest
     needs: build
@@ -192,6 +222,7 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
 
 
 

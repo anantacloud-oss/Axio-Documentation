@@ -3,7 +3,7 @@ layout: default
 title: Break Glass
 parent: Security & Governance
 nav_order: 6
-permalink: /axio/security-governance/break-glass/
+permalink: /security-governance/break-glass/
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/break-glass.css' | relative_url }}">
@@ -245,12 +245,12 @@ permalink: /axio/security-governance/break-glass/
 <nav class="page-navigation cost-page-navigation" aria-label="Documentation navigation">
 
     <a class="nav-button previous"
-       href="{{ '/axio/security-governance/compliance/' | relative_url }}">
+       href="{{ '/security-governance/compliance/' | relative_url }}">
        ← Compliance, risk, and reports
     </a>
 
     <a class="nav-button next"
-       href="{{ '/axio/ai/assistant/' | relative_url }}">
+       href="{{ '/ai/assistant/' | relative_url }}">
        AI Assistant →
     </a>
 

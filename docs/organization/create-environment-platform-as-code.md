@@ -4,7 +4,7 @@ title: Create Environment using Platform as Code
 parent: Environments
 grand_parent: Organization
 nav_order: 2
-permalink: /axio/organization/create-environment-platform-as-code/
+permalink: /organization/create-environment-platform-as-code/
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/environment-pac.css' | relative_url }}">
@@ -321,12 +321,12 @@ spec:
 <div class="page-navigation">
 
 <a class="nav-button previous"
-href="{{ '/axio/organization/environment/create-environment-ui/' | relative_url }}">
+href="{{ '/organization/environment/create-environment-ui/' | relative_url }}">
 ← Create Environment from UI
 </a>
 
 <a class="nav-button next"
-href="{{ '/axio/stack/from-axio/' | relative_url }}">
+href="{{ '/stack/from-axio/' | relative_url }}">
 Create Stack from axio.yaml →
 </a>
 

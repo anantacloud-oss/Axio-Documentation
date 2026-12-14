@@ -3,7 +3,7 @@ layout: default
 nav_order: 3
 parent: Operations
 title: Cost Explorer
-permalink: /axio/operations/cost/
+permalink: /operations/cost/
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/cost-explorer.css' | relative_url }}">
@@ -512,12 +512,12 @@ permalink: /axio/operations/cost/
   <nav class="page-navigation cost-page-navigation" aria-label="Documentation navigation">
 
     <a class="nav-button previous"
-       href="{{ '/axio/operations/drift/' | relative_url }}">
+       href="{{ '/operations/drift/' | relative_url }}">
        ← Drift Detection
     </a>
 
     <a class="nav-button next"
-       href="{{ '/axio/operations/technical-debt/overview/' | relative_url }}">
+       href="{{ '/operations/technical-debt/overview/' | relative_url }}">
        Technical Debt →
     </a>
 

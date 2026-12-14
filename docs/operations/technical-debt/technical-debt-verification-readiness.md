@@ -3,7 +3,7 @@ title: Technical Debt — Verification, Production Readiness & Executive Intelli
 layout: default
 parent: Technical Debt
 nav_order: 10
-permalink: /axio/operations/technical-debt/technical-debt-verification-readiness/
+permalink: /operations/technical-debt/technical-debt-verification-readiness/
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/technical-debt-verification-readiness.css' | relative_url }}">
@@ -196,12 +196,12 @@ permalink: /axio/operations/technical-debt/technical-debt-verification-readiness
  <nav class="page-navigation cost-page-navigation" aria-label="Documentation navigation">
 
     <a class="nav-button previous"
-       href="{{ '/axio/operations/technical-debt/technical-debt-governed-agents-mcp/' | relative_url }}">
+       href="{{ '/operations/technical-debt/technical-debt-governed-agents-mcp/' | relative_url }}">
        ← Governed Agents & MCP
     </a>
 
     <a class="nav-button next"
-       href="{{ '/axio/security-governance/' | relative_url }}">
+       href="{{ '/security-governance/' | relative_url }}">
        Security & Governance →
     </a>
 

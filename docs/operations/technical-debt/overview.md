@@ -3,7 +3,7 @@ layout: default
 title: Overview
 nav_order: 1
 parent: Technical Debt
-permalink: /axio/operations/technical-debt/overview/
+permalink: /operations/technical-debt/overview/
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/technical-debt-overview.css' | relative_url }}">
@@ -290,12 +290,12 @@ permalink: /axio/operations/technical-debt/overview/
 <nav class="page-navigation cost-page-navigation" aria-label="Documentation navigation">
 
     <a class="nav-button previous"
-       href="{{ '/axio/operations/cost/' | relative_url }}">
+       href="{{ '/operations/cost/' | relative_url }}">
        ← Cost Explorer
     </a>
 
     <a class="nav-button next"
-       href="{{ '/axio/operations/technical-debt/technical-debt-aws-phase/' | relative_url }}">
+       href="{{ '/operations/technical-debt/technical-debt-aws-phase/' | relative_url }}">
        AWS account assessment →
     </a>
 

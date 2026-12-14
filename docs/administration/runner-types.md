@@ -3,7 +3,7 @@ layout: default
 title: Runner types
 parent: Runner
 nav_order: 13
-permalink: /axio/administration/runner/runner-types/ 
+permalink: /administration/runner/runner-types/ 
 ---
 
 
@@ -215,12 +215,12 @@ permalink: /axio/administration/runner/runner-types/
 <nav class="page-navigation cost-page-navigation" aria-label="Documentation navigation">
 
     <a class="nav-button previous"
-       href="{{ '/axio/administration/runner/offline-cleanup/' | relative_url }}">
+       href="{{ '/administration/runner/offline-cleanup/' | relative_url }}">
        ← Offline runner cleanup
     </a>
 
     <a class="nav-button next"
-       href="{{ '/axio/administration/integrations/' | relative_url }}">
+       href="{{ '/administration/integrations/' | relative_url }}">
        Administration — Integrations →
     </a>
 

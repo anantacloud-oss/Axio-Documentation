@@ -3,7 +3,7 @@ layout: default
 title: AI Assistant
 parent: AI
 nav_order: 1
-permalink: /axio/ai/assistant/
+permalink: /ai/assistant/
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/assistant.css' | relative_url }}">
@@ -160,13 +160,13 @@ permalink: /axio/ai/assistant/
 <nav class="page-navigation cost-page-navigation" aria-label="Documentation navigation">
 
     <a class="nav-button previous"
-       href="{{ '/axio/security-governance/break-glass/' | relative_url }}">
+       href="{{ '/security-governance/break-glass/' | relative_url }}">
        ← Break Glass
     </a>
   
      
     <a class="nav-button previous"
-       href="{{ '/axio/ai/prompt-library/' | relative_url }}">
+       href="{{ '/ai/prompt-library/' | relative_url }}">
        AI Prompt Library →
     </a>
 
